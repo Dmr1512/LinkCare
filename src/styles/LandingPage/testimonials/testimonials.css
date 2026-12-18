@@ -1,0 +1,241 @@
+.testimonials-section {
+  padding: 5.5rem 0 6rem;
+  background-color: #ffffff;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  align-items: center;
+  gap: 4.5rem;
+}
+
+.testimonial-visual {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 330px;
+}
+
+.visual-blob {
+  position: absolute;
+  width: 92%;
+  height: 92%;
+  background-color: #e4effd;
+  border-radius: 56% 44% 52% 48% / 44% 52% 48% 56%;
+  z-index: 0;
+  animation: blob-morph 12s ease-in-out infinite alternate;
+}
+
+@keyframes blob-morph {
+  0% {
+    border-radius: 56% 44% 52% 48% / 44% 52% 48% 56%;
+  }
+  100% {
+    border-radius: 46% 54% 44% 56% / 54% 46% 54% 46%;
+  }
+}
+
+.visual-dots {
+  position: absolute;
+  left: 6%;
+  bottom: 6%;
+  width: 112px;
+  height: 112px;
+  background-image: radial-gradient(#a7bddb 1.8px, transparent 1.8px);
+  background-size: 12px 12px;
+  z-index: 1;
+}
+
+.chat-preview-card {
+  position: relative;
+  z-index: 2;
+  width: min(360px, 88%);
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 1.4rem 1.35rem;
+  box-shadow: 0 22px 45px rgba(15, 38, 70, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  animation: float-card 5s ease-in-out infinite;
+}
+
+.chat-badge-icon {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #b52117;
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 8px 18px rgba(181, 33, 23, 0.3);
+}
+
+.chat-row {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.chat-row--reverse {
+  flex-direction: row-reverse;
+}
+
+.chat-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.chat-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  width: 100%;
+}
+
+.chat-lines--end {
+  align-items: flex-end;
+}
+
+.chat-bar {
+  display: block;
+  height: 10px;
+  border-radius: 999px;
+}
+
+.chat-bar--blue {
+  width: 68%;
+  background-color: #cce0fb;
+}
+
+.chat-bar--mint {
+  width: 72%;
+  background-color: #a9f4e4;
+}
+
+.chat-bar--gray {
+  background-color: #e5e9f0;
+}
+
+.chat-bar--sm {
+  width: 42%;
+  height: 8px;
+}
+
+.shimmer-bar {
+  position: relative;
+  overflow: hidden;
+}
+
+.shimmer-bar::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.55),
+    transparent
+  );
+  transform: translateX(-100%);
+  animation: shimmer 2.8s infinite;
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.testimonials-title {
+  font-size: clamp(1.85rem, 3vw, 2.4rem);
+  font-weight: 700;
+  color: #0b1f3a;
+  margin: 0 0 1.25rem;
+  letter-spacing: -0.02em;
+}
+
+.testimonial-slide {
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.testimonial-slide.is-changing {
+  opacity: 0;
+  transform: translateY(6px);
+}
+
+.testimonial-quote {
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: #36475c;
+  margin: 0 0 1.8rem;
+  max-width: 500px;
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin-bottom: 1.6rem;
+}
+
+.author-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.author-name {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #0b1f3a;
+}
+
+.author-role {
+  font-size: 0.85rem;
+  color: #5b6c80;
+}
+
+.testimonial-controls {
+  display: flex;
+  gap: 0.65rem;
+}
+
+.circle-nav-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid #d7e0ea;
+  background-color: #ffffff;
+  color: #0b1f3a;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.circle-nav-btn:hover {
+  background-color: #f3f7fc;
+  border-color: #0b1f3a;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 900px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .testimonial-visual {
+    order: 2;
+  }
+}

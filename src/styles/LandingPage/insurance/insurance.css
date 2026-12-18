@@ -1,0 +1,257 @@
+.insurance-section {
+  padding: 5.5rem 0;
+  background-color: #ffffff;
+}
+
+.insurance-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  align-items: center;
+  gap: 4.5rem;
+}
+
+.insurance-title {
+  font-size: clamp(1.9rem, 3.2vw, 2.55rem);
+  font-weight: 700;
+  color: #0b1f3a;
+  line-height: 1.15;
+  margin: 0 0 1.1rem;
+  letter-spacing: -0.02em;
+}
+
+.insurance-description {
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: #4f6075;
+  margin: 0 0 1.6rem;
+  max-width: 470px;
+}
+
+.insurance-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.insurance-list-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.92rem;
+  color: #2c3e52;
+}
+
+.check-badge {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.check-badge--blue {
+  background-color: #e0f0ff;
+  color: #0284c7;
+}
+
+.check-badge--mint {
+  background-color: #ccf7ee;
+  color: #006b5e;
+}
+
+.check-badge--red {
+  background-color: #fde4e1;
+  color: #b52117;
+}
+
+.btn-primary-red {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.78rem 1.6rem;
+  background-color: #a8201a;
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.btn-primary-red:hover {
+  background-color: #8f1b15;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(168, 32, 26, 0.22);
+}
+
+.insurance-visual {
+  position: relative;
+  min-height: 360px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.insurance-blob {
+  position: absolute;
+  width: 82%;
+  height: 82%;
+  background-color: #e6f0fd;
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.insurance-dots {
+  position: absolute;
+  left: 12%;
+  bottom: 10%;
+  width: 108px;
+  height: 108px;
+  background-image: radial-gradient(#a7bddb 1.8px, transparent 1.8px);
+  background-size: 12px 12px;
+  z-index: 1;
+}
+
+.wait-card {
+  position: absolute;
+  top: 6%;
+  left: 6%;
+  z-index: 2;
+  width: 245px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 1.15rem 1.2rem;
+  box-shadow: 0 18px 40px rgba(11, 31, 58, 0.12);
+}
+
+.wait-card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.wait-card-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.wait-card-name {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #0b1f3a;
+}
+
+.wait-card-sub {
+  font-size: 0.78rem;
+  color: #5b6c80;
+}
+
+.mini-chart {
+  height: 54px;
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.mini-chart-bar {
+  width: 10px;
+  border-radius: 999px;
+  transform: scaleY(0);
+  transform-origin: bottom;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.mini-chart-bar.is-growing {
+  transform: scaleY(1);
+}
+
+.urgent-card {
+  position: absolute;
+  right: 4%;
+  bottom: 10%;
+  z-index: 3;
+  width: 240px;
+  background-color: #06254a;
+  color: #ffffff;
+  border-radius: 16px;
+  padding: 1.1rem 1.15rem;
+  box-shadow: 0 20px 42px rgba(6, 37, 74, 0.25);
+}
+
+.float-animation-delayed {
+  animation: float-card 5.5s ease-in-out 1.2s infinite;
+}
+
+.urgent-card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-bottom: 0.75rem;
+}
+
+.urgent-card-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.urgent-card-meta {
+  flex: 1;
+}
+
+.urgent-card-name {
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.urgent-card-status {
+  font-size: 0.74rem;
+  color: #4ee4c1;
+}
+
+.urgent-badge-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #b52117;
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.urgent-card-text {
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .insurance-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .insurance-visual {
+    min-height: 390px;
+  }
+
+  .wait-card {
+    left: 2%;
+  }
+
+  .urgent-card {
+    right: 2%;
+  }
+}

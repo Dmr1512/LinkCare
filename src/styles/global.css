@@ -1,0 +1,11 @@
+@import './LandingPage/base/base.css';
+@import './LandingPage/animation/animation.css';
+@import './LandingPage/header/header.css';
+@import './LandingPage/hero/hero.css';
+@import './LandingPage/luz/luz.css';
+@import './LandingPage/insurance/insurance.css';
+@import './LandingPage/features/features.css';
+@import './LandingPage/goals/goals.css';
+@import './LandingPage/pwa/pwa.css';
+@import './LandingPage/testimonials/testimonials.css';
+@import './LandingPage/footer/footer.css';

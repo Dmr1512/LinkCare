@@ -1,0 +1,117 @@
+.pwa-section {
+  padding: 5.5rem 0;
+  background-color: #ffffff;
+}
+
+.pwa-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+  flex-wrap: wrap;
+}
+
+.pwa-title {
+  font-size: clamp(1.85rem, 3vw, 2.4rem);
+  font-weight: 700;
+  color: #0b1f3a;
+  margin: 0 0 0.6rem;
+  letter-spacing: -0.02em;
+}
+
+.pwa-subtitle {
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: #526277;
+  max-width: 480px;
+  margin: 0;
+}
+
+.btn-outline-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.65rem 1.25rem;
+  border: 1px solid #d7e0ea;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #0b1f3a;
+  font-size: 0.86rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color 0.2s ease, background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.btn-outline-secondary:hover {
+  border-color: #0b1f3a;
+  background-color: #f4f7fb;
+  transform: translateY(-1px);
+}
+
+.pwa-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.pwa-card {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  box-shadow: 0 12px 28px rgba(11, 31, 58, 0.08);
+  cursor: pointer;
+}
+
+.pwa-card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.pwa-card:hover .pwa-card-image {
+  transform: scale(1.06);
+}
+
+.pwa-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(6, 20, 42, 0.82) 0%,
+    rgba(6, 20, 42, 0.25) 45%,
+    transparent 100%
+  );
+  transition: opacity 0.3s ease;
+}
+
+.pwa-card-content {
+  position: absolute;
+  left: 1.25rem;
+  right: 1.25rem;
+  bottom: 1.15rem;
+  color: #ffffff;
+  z-index: 2;
+}
+
+.pwa-card-title {
+  font-size: 1.12rem;
+  font-weight: 700;
+  margin: 0 0 0.2rem;
+}
+
+.pwa-card-subtitle {
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+@media (max-width: 900px) {
+  .pwa-grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+}
